@@ -57,6 +57,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 ### Security
+- **Vite 7.2.6 → 7.3.8** in `frontend/` (dev dependency), for CVE-2026-140097 (critical): remote code execution through the Vite dev server when it listens on the network (`--host` / `server.host`).
 
 - Implementadas proteções contra ataques de DoS via infinite loops no refresh de autenticação
 - Adicionado timeout para prevenir requests pendentes indefinidamente
